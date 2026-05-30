@@ -1,0 +1,47 @@
+{
+  "cycle_ms": 30000,
+  "animations": [
+    {
+      "id": "sleep_mobi",
+      "type": "sequence",
+      "name": "Mobi dormindo",
+      "frames": ["SLEEP_F1", "SLEEP_F2", "SLEEP_F3"],
+      "frame_ms": 500
+    },
+    {
+      "id": "headset",
+      "type": "sequence",
+      "name": "Headset pulsando",
+      "frames": ["HEADSET_F1", "HEADSET_F2", "HEADSET_F3"],
+      "frame_ms": 200
+    },
+    {
+      "id": "paddle_ball",
+      "type": "game",
+      "name": "Paddle Ball",
+      "tick_ms": 50,
+      "config": {
+        "ship_bitmap": "ship",
+        "max_rocks": 3,
+        "max_bullets": 2,
+        "rock_spawn_interval": { "min": 10, "max": 22 },
+        "fire_interval": 5,
+        "ship_y": 56
+      }
+    },
+    {
+      "id": "space_shooter",
+      "type": "game",
+      "name": "Space Shooter",
+      "tick_ms": 80,
+      "config": {
+        "ship_bitmap": "ship",
+        "max_rocks": 3,
+        "max_bullets": 2,
+        "rock_spawn_interval": { "min": 10, "max": 22 },
+        "fire_interval": 5,
+        "ship_y": 56
+      }
+    }
+  ]
+}
